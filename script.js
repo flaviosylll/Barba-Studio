@@ -1,6 +1,6 @@
 // --- CONFIGURAÇÃO NUVEM SUPABASE ---
-const SUPABASE_URL = "https://amdiaevxeajvqktdrbnz.supabase.co";
-const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFtZGlhZXZ4ZWFqdnFrdGRyYm56Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTM0MTEzMjMsImV4cCI6MjEwODk4NzMyM30.8Dt7jMKYa49BU7b8LgArnRvKzOhPZCpBMqpz3uVfhL8";
+const SUPABASE_URL = "https://gznfarhlbshfsfxuvneh.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_geLKrUCeTvv5zlvmKefVBw_NxEaYyQL";
 
 function getSupabase() {
   if (window._supabaseClient) return window._supabaseClient;
@@ -133,7 +133,7 @@ async function recuperarSenhaSms(event) {
       mostrarTela('card-login');
     }
   } catch (e) {
-    alert("Telemóvel não encontrado.");
+      alert("Telemóvel não encontrado.");
   }
 }
 
